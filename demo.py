@@ -14,3 +14,5 @@ if __name__ == '__main__':
     print('Hash:', simple_hash('abc', 8))
     table = HashTable(); table.put('a', 1); print('Table:', table.get('a'))
     cache = LRUCache(2); cache.put('a', 1); cache.put('b', 2); print('LRU:', cache.get('a'))
+print('Bubble Negative:', bubble_sort([3, -1, 3, 0]))
+print('Quick Negative:', quick_sort([3, -1, 3, 0]))
